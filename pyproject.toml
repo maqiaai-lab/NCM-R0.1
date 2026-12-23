@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncm-r01"
+version = "0.1.0"
+description = "NCM R0.1: a robot manipulation policy built on Next-Concept Modeling (inference code)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "maqia"}]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy", "transformers>=4.40", "sentencepiece"]
+
+[project.urls]
+Homepage = "https://maqia.ai/research/ncm-r0-1/"
+
+[tool.setuptools]
+packages = ["ncm_r01"]

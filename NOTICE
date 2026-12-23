@@ -1,0 +1,18 @@
+NCM R0.1
+Copyright 2026 maqia
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes or builds on the following third-party work:
+
+- DINOv2 (Meta Platforms, Inc.), Apache License 2.0. The image encoder of NCM R0.1 starts from DINOv2-small
+  (facebook/dinov2-small) and was fine-tuned; its weights are part of policy/ncm_r01.pt.
+- SigLIP (Google LLC), Apache License 2.0. The text reader was distilled from the text encoder of SigLIP so400m;
+  text_reader/tokenizer/ contains SigLIP's tokenizer files (google/siglip-so400m-patch14-224).
+- Next-Concept Modeling (HazyResearch/ncm), MIT License, Copyright (c) 2025 hermann kumbong. NCM R0.1 applies the
+  coarse-to-fine, level-parallel generation of Next-Concept Modeling to robot actions.
+- robosuite, MIT License, Copyright (c) 2022 Stanford Vision and Learning Lab and UT Robot Perception and Learning Lab:
+  quat2axisangle in ncm_r01/libero_obs.py.
+- openpi (Physical Intelligence), Apache License 2.0: the LIBERO observation layout in ncm_r01/libero_obs.py follows its
+  LIBERO example.
+- LIBERO (Lifelong-Robot-Learning/LIBERO), MIT License: the benchmark and simulator the examples run on (not included).
