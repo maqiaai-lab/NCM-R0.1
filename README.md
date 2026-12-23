@@ -4,7 +4,7 @@
 
 **Paper:** [Next-Concept Modeling for Robot Control: Deciding Where Before How, from Coarse to Fine](https://doi.org/10.5281/zenodo.25577921)
 
-**[Model page: videos, results and side-by-side comparisons](https://maqia.ai/research/ncm-r0-1/)** · Weights: `maqia/NCM-R0.1` on Hugging Face · Licence: Apache 2.0
+**[Model page: videos, results and side-by-side comparisons](https://maqia.ai/research/ncm-r0-1/)** · Weights: [maqia/NCM-R0.1-release](https://huggingface.co/maqia/NCM-R0.1-release) on Hugging Face · Licence: Apache 2.0
 
 <p align="center"><img src="media/wall.gif" width="100%" alt="Nine successful runs of NCM R0.1 in simulation, in a grid of three rows and three columns"></p>
 <p align="center"><sub>Nine successful runs of NCM R0.1 in simulation, at simulation speed. Top row: the recorded start, nothing moved. Middle: objects in new places. Bottom: objects in new places and other changes (camera, surfaces, light). Full video: <a href="media/wall.mp4">media/wall.mp4</a></sub></p>
@@ -56,7 +56,7 @@ clips are in [`media/`](media/).
 
 ```
 pip install -e .            # torch, numpy, transformers, sentencepiece
-huggingface-cli download maqia/NCM-R0.1 --local-dir NCM-R0.1-weights
+huggingface-cli download maqia/NCM-R0.1-release --local-dir NCM-R0.1-weights
 ```
 
 ## Use
