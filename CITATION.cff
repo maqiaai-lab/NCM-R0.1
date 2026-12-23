@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use NCM R0.1, please cite the paper."
+title: "NCM R0.1"
+authors:
+  - family-names: Rodrigues
+    given-names: Tomás
+    affiliation: maqia
+    orcid: "https://orcid.org/0009-0000-7180-4709"
+  - family-names: Rodrigues
+    given-names: Pedro
+    affiliation: maqia
+    orcid: "https://orcid.org/0009-0001-7232-1327"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Next-Concept Modeling for Robot Control: Deciding Where Before How, from Coarse to Fine"
+  authors:
+    - family-names: Rodrigues
+      given-names: Tomás
+      orcid: "https://orcid.org/0009-0000-7180-4709"
+    - family-names: Rodrigues
+      given-names: Pedro
+      orcid: "https://orcid.org/0009-0001-7232-1327"
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25577921
+  url: "https://doi.org/10.5281/zenodo.25577921"

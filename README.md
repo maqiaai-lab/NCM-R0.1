@@ -1,5 +1,9 @@
 # NCM R0.1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25577921.svg)](https://doi.org/10.5281/zenodo.25577921)
+
+**Paper:** [Next-Concept Modeling for Robot Control: Deciding Where Before How, from Coarse to Fine](https://doi.org/10.5281/zenodo.25577921)
+
 **[Model page: videos, results and side-by-side comparisons](https://maqia.ai/research/ncm-r0-1/)** · Weights: `maqia/NCM-R0.1` on Hugging Face · Licence: Apache 2.0
 
 <p align="center"><img src="media/wall.gif" width="100%" alt="Nine successful runs of NCM R0.1 in simulation, in a grid of three rows and three columns"></p>
@@ -75,13 +79,20 @@ LIBERO's 40 instructions are looked up in `text_features/`; other wording is enc
 
 ## Citation
 
-```
-@misc{ncm_r01_2026,
-  title  = {NCM R0.1: robot control with Next-Concept Modeling},
-  author = {maqia},
-  year   = {2026},
-  url    = {https://maqia.ai/research/ncm-r0-1/}
+If you use NCM R0.1, please cite the paper:
+
+```bibtex
+@misc{rodrigues2026ncmr01,
+  author    = {Rodrigues, Tom{\'a}s and Rodrigues, Pedro},
+  title     = {Next-Concept Modeling for Robot Control: Deciding Where Before How, from Coarse to Fine},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25577921},
+  url       = {https://doi.org/10.5281/zenodo.25577921}
 }
 ```
 
-Please also cite Next-Concept Modeling (github.com/HazyResearch/ncm).
+Please also cite Next-Concept Modeling (arXiv:2610.14162; github.com/HazyResearch/ncm).
+
+The code and the weights are licensed under Apache 2.0 (LICENSE); the paper is licensed under CC BY 4.0.
