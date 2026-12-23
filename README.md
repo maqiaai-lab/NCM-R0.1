@@ -1,5 +1,10 @@
 # NCM R0.1
 
+**[Model page: videos, results and side-by-side comparisons](https://maqia.ai/research/ncm-r0-1/)** · Weights: `maqia/NCM-R0.1` on Hugging Face · Licence: Apache 2.0
+
+<p align="center"><img src="media/wall.gif" width="100%" alt="Nine successful runs of NCM R0.1 in simulation, in a grid of three rows and three columns"></p>
+<p align="center"><sub>Nine successful runs of NCM R0.1 in simulation, at simulation speed. Top row: the recorded start, nothing moved. Middle: objects in new places. Bottom: objects in new places and other changes (camera, surfaces, light). Full video: <a href="media/wall.mp4">media/wall.mp4</a></sub></p>
+
 NCM R0.1 is a robot manipulation policy by maqia. It is built on Next-Concept Modeling (NCM; Kumbong et al., Hazy
 Research, Stanford University): each stretch of 10 future actions is written as discrete codes on four levels of
 detail (1, 2, 5 and 10 codes), from coarse to fine, and all codes of a level come out in one parallel pass. It reads
@@ -7,10 +12,6 @@ the scene and wrist camera pictures, the arm's state and one written instruction
 
 This repository contains the code to **run** NCM R0.1. The weights are on Hugging Face. Training code and training data
 are not released.
-
-- Model page: https://maqia.ai/research/ncm-r0-1/
-- Weights: `maqia/NCM-R0.1` on Hugging Face (folder `NCM-R0.1-weights` below)
-- Licence: Apache 2.0, for the code and the weights (see LICENSE and NOTICE)
 
 ## Results
 
@@ -29,6 +30,23 @@ NVIDIA A100 (median, batch 1).
 
 It was trained on LIBERO's human demonstrations and additional scenes generated from LIBERO's tasks; no benchmark
 test case was used in training.
+
+## Videos
+
+NCM R0.1 on four LIBERO-Pro 2.0 test scenes: one filmed run per scene, from the robot's scene camera. More, side by side with
+Cosmos Policy and π0.5 on the same scenes, on the [model page](https://maqia.ai/research/ncm-r0-1/).
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="media/libero_object-8_D07_ncm.gif" width="100%" alt="Camera motion"><br><sub><b>Camera motion</b><br>"pick up the chocolate pudding and place it in the basket"<br>solved after 141 steps (7.1 s)</sub></td>
+<td align="center" width="25%"><img src="media/libero_object-1_D02_ncm.gif" width="100%" alt="Receiver pose update"><br><sub><b>Receiver pose update</b><br>"pick up the cream cheese and place it in the basket"<br>solved after 191 steps (9.6 s)</sub></td>
+<td align="center" width="25%"><img src="media/libero_10-8_D17_ncm.gif" width="100%" alt="Grasp failure result"><br><sub><b>Grasp failure result</b><br>"put both moka pots on the stove"<br>solved after 340 steps (17.0 s)</sub></td>
+<td align="center" width="25%"><img src="media/libero_10-5_S11_ncm.gif" width="100%" alt="Similar distractors"><br><sub><b>Similar distractors</b><br>"pick up the book and place it in the back compartment of the caddy"<br>solved after 120 steps (6.0 s)</sub></td>
+</tr>
+</table>
+
+These test-scene runs used the run-time rules of our LIBERO-Pro 2.0 runs, which are not part of this release. Full-size
+clips are in [`media/`](media/).
 
 ## Install
 
