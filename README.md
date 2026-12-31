@@ -19,14 +19,15 @@ are not released.
 
 ## Results
 
-Our own runs of these exact weights. None is an official leaderboard entry.
+The LIBERO-MAX and LIBERO-Pro 2.0 results are **official leaderboard entries**, reviewed by the benchmark teams. The other two
+are our runs of these exact weights.
 
 | Benchmark | Result | Acting |
 |---|---|---|
-| LIBERO-MAX, all 8,000 pairs | **68.9%** after the change, 83.0% unchanged: the highest of the 17 trained policies on the public leaderboard of 23 Dec 2026 (two LLM coding agents rank above, at 4 to 8 minutes per episode) | plain |
+| [LIBERO-MAX](https://liberomax.github.io/), all 8,000 pairs | **68.9%** after the change, 83.0% unchanged: **1st of the 17 trained policies** on the official leaderboard; only two LLM coding agents, at 4 to 8 minutes per episode, score higher | plain |
+| [LIBERO-Pro 2.0](https://racingemperor.github.io/LIBERO-Pro2.0/) test (December 2026 version) | **69.5%** overall, 95.4% unchanged: **7th of 26** on the official leaderboard, the best policy under one billion parameters | plain + run-time rules **not included in this release** |
 | LIBERO, four suites, 2,000 episodes | **96.2%** | plain |
 | LIBERO-Plus, 10,030 episodes | **89.9%** (instructions in their intended wording) | plain |
-| LIBERO-Pro 2.0 test (December 2026 version) | 69.5% overall; 7th of 26 on the leaderboard of 23 Dec 2026 | plain + run-time rules **not included in this release** |
 
 "Plain" acting is what `PlainActing` does: a plan every 2 steps, each executed step the average of the stored plans that
 cover it, the gripper by majority vote. NCM R0.1 has 96,941,049 parameters in all; one call takes about 35 ms on an
